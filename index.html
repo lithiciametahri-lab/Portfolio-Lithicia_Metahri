@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Metahri Lithicia - Portfolio SISR</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">ML</div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#accueil" class="nav-link">
+                    <svg class="nav-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                        <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                    </svg>
+                    Accueil
+                </a></li>
+                <li><a href="#apropos" class="nav-link">
+                    <svg class="nav-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="12" cy="7" r="4"></circle>
+                    </svg>
+                    À propos
+                </a></li>
+                <li><a href="#competences" class="nav-link">
+                    <svg class="nav-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="16 18 22 12 16 6"></polyline>
+                        <polyline points="8 6 2 12 8 18"></polyline>
+                    </svg>
+                    Compétences
+                </a></li>
+                <li><a href="#certifications" class="nav-link">
+                    <svg class="nav-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                    </svg>
+                    Certifications
+                </a></li>
+                <li><a href="#e5" class="nav-link">
+                    <svg class="nav-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                        <polyline points="14 2 14 8 20 8"></polyline>
+                    </svg>
+                    E5
+                </a></li>
+                <li><a href="#e6" class="nav-link">
+                    <svg class="nav-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                        <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                    </svg>
+                    E6
+                </a></li>
+                <li><a href="#veille" class="nav-link">
+                    <svg class="nav-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.35-4.35"></path>
+                    </svg>
+                    Veille Tech
+                </a></li>
+                <li><a href="#contact" class="nav-link">
+                    <svg class="nav-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                    </svg>
+                    Contact
+                </a></li>
+            </ul>
+            <button class="theme-toggle" id="theme-toggle" aria-label="Basculer le mode sombre">
+                <svg class="sun-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="5"></circle>
+                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                </svg>
+                <svg class="moon-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Section Accueil -->
+        <section id="accueil" class="section-accueil">
+            <div class="hero-container">
+                <div class="hero-content fade-in">
+                    <p class="hero-greeting">Bienvenue sur mon portfolio</p>
+                    <h1 class="hero-title">
+                        <span class="title-line">Metahri</span>
+                        <span class="title-line accent">Lithicia</span>
+                    </h1>
+                    <p class="hero-subtitle">Étudiante en BTS SIO SISR</p>
+                    <p class="hero-description">Future Administratrice Systèmes & Réseaux<br>Passionnée par l'Infrastructure as Code et la Cybersécurité</p>
+                    <div class="hero-cta">
+                        <a href="CV_TYPE.pdf" class="btn btn-primary" target="_blank">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                <polyline points="14 2 14 8 20 8"></polyline>
+                            </svg>
+                            Voir mon CV
+                        </a>
+                        <a href="CV_TYPE.pdf" class="btn btn-secondary" download>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                <polyline points="7 10 12 15 17 10"></polyline>
+                                <line x1="12" y1="15" x2="12" y2="3"></line>
+                            </svg>
+                            Télécharger mon CV
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-decoration">
+                    <div class="floating-shape shape-1"></div>
+                    <div class="floating-shape shape-2"></div>
+                    <div class="floating-shape shape-3"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section À propos -->
+        <section id="apropos" class="section-page">
+            <div class="page-container fade-in">
+                <div class="page-header">
+                    <span class="page-number">01</span>
+                    <h2 class="page-title">À propos de moi</h2>
+                    <div class="title-underline"></div>
+                </div>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p class="lead-text">Je m'appelle <strong>Metahri Lithicia</strong>, étudiante en première année de BTS SIO (Services Informatiques aux Organisations), où j'ai choisi de me spécialiser dans l'option <strong>SISR</strong> (Solutions d'Infrastructure, Systèmes et Réseaux).</p>
+                        
+                        <p>Passionnée par les rouages invisibles qui permettent aux entreprises de communiquer et de sécuriser leurs données, j'ai rapidement développé un intérêt marqué pour l'administration des systèmes et l'architecture des réseaux. Mon parcours a débuté avec une curiosité pour la gestion des serveurs, ce qui m'a conduite à obtenir mes premières certifications Cisco NetAcad en réseaux et en cybersécurité.</p>
+                        
+                        <h3>Pourquoi l'option SISR ?</h3>
+                        <p>Le choix de cette spécialisation est pour moi une évidence. J'aime la rigueur technique qu'impose la gestion d'un parc informatique : de la configuration de services critiques comme <strong>Active Directory</strong> et le <strong>DNS</strong>, jusqu'à l'automatisation moderne via l'<strong>Infrastructure as Code</strong>.</p>
+                        
+                        <p>Mon objectif est de devenir <strong>Administratrice Systèmes et Réseaux</strong>, avec une sensibilité particulière pour la cybersécurité. À travers ce portfolio, je partage mes réalisations de classe (E5), mes expériences en entreprise (E6) ainsi que ma veille technologique sur des outils comme <strong>Ansible</strong> et <strong>Terraform</strong>, qui représentent pour moi l'avenir de l'infrastructure agile.</p>
+                    </div>
+                    <div class="about-visual">
+                        <div class="profile-card">
+                            <div class="profile-icon">
+                                <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                                    <circle cx="12" cy="7" r="4"></circle>
+                                </svg>
+                            </div>
+                            <h4>Formation actuelle</h4>
+                            <p>BTS SIO option SISR</p>
+                            <p class="year">2024 - 2026</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Compétences -->
+        <section id="competences" class="section-page">
+            <div class="page-container fade-in">
+                <div class="page-header">
+                    <span class="page-number">02</span>
+                    <h2 class="page-title">Mes Compétences</h2>
+                    <div class="title-underline"></div>
+                </div>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="9" cy="7" r="4"></circle>
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                            </svg>
+                        </div>
+                        <h3>Support Utilisateur</h3>
+                        <ul>
+                            <li>Support technique</li>
+                            <li>Helpdesk</li>
+                            <li>Diagnostic technique</li>
+                            <li>Gestion et résolution des incidents</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                                <line x1="8" y1="21" x2="16" y2="21"></line>
+                                <line x1="12" y1="17" x2="12" y2="21"></line>
+                            </svg>
+                        </div>
+                        <h3>Gestion du Parc Informatique</h3>
+                        <ul>
+                            <li>Administration du parc</li>
+                            <li>Maintenance matérielle/logicielle</li>
+                            <li>Configuration des postes</li>
+                            <li>Inventaire des équipements</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                            </svg>
+                        </div>
+                        <h3>Virtualisation</h3>
+                        <ul>
+                            <li>VMWare</li>
+                            <li>Hyper-V</li>
+                            <li>Proxmox</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M4 10h12"></path>
+                                <path d="M4 14h9"></path>
+                                <path d="M19 6a7.7 7.7 0 0 0-5.2-2A7.9 7.9 0 0 0 6 12c0 4.4 3.5 8 7.8 8 2 0 3.8-.8 5.2-2"></path>
+                            </svg>
+                        </div>
+                        <h3>Administration Systèmes</h3>
+                        <ul>
+                            <li>Microsoft Server</li>
+                            <li>Windows Client</li>
+                            <li>Linux</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                            </svg>
+                        </div>
+                        <h3>Services Réseaux</h3>
+                        <ul>
+                            <li>Apache, FTP, SSH</li>
+                            <li>AD-DS, DHCP, DNS</li>
+                            <li>Proxy, AD-DS</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                            </svg>
+                        </div>
+                        <h3>Sécurité</h3>
+                        <ul>
+                            <li>Pare-feu</li>
+                            <li>ACL</li>
+                            <li>Stratégies de sécurité Microsoft</li>
+                            <li>pfSense</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <line x1="2" y1="12" x2="22" y2="12"></line>
+                                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                            </svg>
+                        </div>
+                        <h3>Réseaux</h3>
+                        <ul>
+                            <li>LAN, WAN, TCP/IP</li>
+                            <li>Cisco, Routage, VLAN</li>
+                            <li>RIP, NAT, Spanning Tree</li>
+                            <li>WiFi</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="16 18 22 12 16 6"></polyline>
+                                <polyline points="8 6 2 12 8 18"></polyline>
+                            </svg>
+                        </div>
+                        <h3>Scripting</h3>
+                        <ul>
+                            <li>Python</li>
+                            <li>MATLAB</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                                <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+                            </svg>
+                        </div>
+                        <h3>Supervision</h3>
+                        <ul>
+                            <li>Wireshark</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Certifications -->
+        <section id="certifications" class="section-page">
+            <div class="page-container fade-in">
+                <div class="page-header">
+                    <span class="page-number">03</span>
+                    <h2 class="page-title">Certifications</h2>
+                    <div class="title-underline"></div>
+                </div>
+                <div class="certifications-showcase">
+                    <a href="certification_reseaux.pdf" class="cert-card" target="_blank">
+                        <div class="cert-badge">
+                            <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                            </svg>
+                        </div>
+                        <h3>Introduction aux Réseaux</h3>
+                        <p class="cert-provider">CISCO NETACAD</p>
+                        <p class="cert-year">2025</p>
+                        <div class="cert-details">
+                            <p>Certification couvrant les fondamentaux des réseaux informatiques, protocoles TCP/IP, et configuration des équipements Cisco.</p>
+                        </div>
+                    </a>
+
+                    <a href="certification_cybersecurite.pdf" class="cert-card" target="_blank">
+                        <div class="cert-badge">
+                            <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                            </svg>
+                        </div>
+                        <h3>Introduction à la Cybersécurité</h3>
+                        <p class="cert-provider">CISCO NETACAD</p>
+                        <p class="cert-year">2026</p>
+                        <div class="cert-details">
+                            <p>Formation complète sur les principes de la cybersécurité, les menaces actuelles et les bonnes pratiques de sécurisation des infrastructures.</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Épreuve E5 -->
+        <section id="e5" class="section-page">
+            <div class="page-container fade-in">
+                <div class="page-header">
+                    <span class="page-number">04</span>
+                    <h2 class="page-title">E5 - Réalisations en Classe</h2>
+                    <div class="title-underline"></div>
+                </div>
+                <p class="page-intro">Voici mes comptes-rendus de travaux pratiques et projets réalisés durant ma formation.</p>
+                <div class="documents-grid">
+                    <a href="mission1.pdf" class="doc-card" target="_blank">
+                        <div class="doc-icon">
+                            <svg width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                <polyline points="14 2 14 8 20 8"></polyline>
+                                <line x1="16" y1="13" x2="8" y2="13"></line>
+                                <line x1="16" y1="17" x2="8" y2="17"></line>
+                                <polyline points="10 9 9 9 8 9"></polyline>
+                            </svg>
+                        </div>
+                        <h3>Mission 1</h3>
+                        <p>Mise en place et configurationd'un switch niveau 3 (Cisco) et d'une borne WiFi</p>
+                    </a>
+
+                    <a href="Mission 2.pdf" class="doc-card" target="_blank">
+                        <div class="doc-icon">
+                            <svg width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                <polyline points="14 2 14 8 20 8"></polyline>
+                                <line x1="16" y1="13" x2="8" y2="13"></line>
+                                <line x1="16" y1="17" x2="8" y2="17"></line>
+                                <polyline points="10 9 9 9 8 9"></polyline>
+                            </svg>
+                        </div>
+                        <h3>Mission 2</h3>
+                        <p>Mise en œuvre d'un cluster de pare-feu en haute disponibilité</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Épreuve E6 -->
+        <section id="e6" class="section-page">
+            <div class="page-container fade-in">
+                <div class="page-header">
+                    <span class="page-number">05</span>
+                    <h2 class="page-title">E6 - Parcours Professionnel</h2>
+                    <div class="title-underline"></div>
+                </div>
+                <p class="page-intro">Présentation de mon projet réalisé lors de mon stage en entreprise.</p>
+                <div class="documents-grid">
+                    <a href="projet_e6.pdf" class="doc-card featured" target="_blank">
+                        <div class="doc-icon">
+                            <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                            </svg>
+                        </div>
+                        <h3>Projet de Stage</h3>
+                        <p>Documentation complète de mon projet professionnel réalisé en entreprise, incluant l'analyse, la mise en œuvre et le bilan de la mission.</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Veille Technologique -->
+        <section id="veille" class="section-page">
+            <div class="page-container fade-in">
+                <div class="page-header">
+                    <span class="page-number">06</span>
+                    <h2 class="page-title">Veille Technologique 2026</h2>
+                    <div class="title-underline"></div>
+                </div>
+                <div class="veille-content">
+                    <div class="veille-hero">
+                        <h3>Infrastructure as Code (IaC)</h3>
+                        <p class="veille-subtitle">L'avenir de l'infrastructure agile et automatisée</p>
+                    </div>
+
+                    <!-- Pourquoi cette veille -->
+                    <div class="veille-why-section">
+                        <h4>Pourquoi ce choix ?</h4>
+                        <p>Dans mon futur métier d'administratrice système, la gestion manuelle (se connecter à chaque serveur pour taper des commandes) devient trop lente et risquée. J'ai choisi l'Infrastructure as Code (IaC) car c'est la méthode moderne pour gérer un parc informatique : on écrit des scripts (du code) qui configurent automatiquement nos serveurs et réseaux.</p>
+                        <p><strong>Les bénéfices que je retiens :</strong></p>
+                        <ul class="evolution-list">
+                            <li><strong>Rapidité :</strong> Déployer 10 serveurs en 2 minutes.</li>
+                            <li><strong>Fiabilité :</strong> Zéro erreur humaine lors de la configuration.</li>
+                            <li><strong>Historique :</strong> On sait exactement qui a modifié quoi et quand.</li>
+                        </ul>
+                    </div>
+
+                    <div class="veille-section">
+                        <h4><span class="section-number">🛠️</span> Les outils que je surveille</h4>
+                        <p class="intro-text">Ma veille se concentre sur le duo leader du marché en 2026.</p>
+                        
+                        <div class="tool-comparison">
+                            <div class="tool-card terraform">
+                                <div class="tool-header">
+                                    <h5>1. Terraform & OpenTofu</h5>
+                                    <span class="tool-tag">L'Architecte</span>
+                                </div>
+                                <p style="color: var(--text-secondary); margin-bottom: 1rem;">Ils servent à créer l'infrastructure (le réseau, les machines virtuelles, le stockage).</p>
+                                <ul class="tool-features">
+                                    <li><strong>Terraform :</strong> L'outil de référence mondial.</li>
+                                    <li><strong>OpenTofu :</strong> La version 100% "Open Source" que je suis de près pour les entreprises qui veulent éviter les coûts de licence.</li>
+                                </ul>
+                            </div>
+
+                            <div class="tool-card ansible">
+                                <div class="tool-header">
+                                    <h5>2. Ansible</h5>
+                                    <span class="tool-tag">Le Configurateur</span>
+                                </div>
+                                <p style="color: var(--text-secondary); margin-bottom: 1rem;">Une fois la machine créée, Ansible prend le relais pour installer les logiciels et les sécuriser.</p>
+                                <ul class="tool-features">
+                                    <li><strong>Approche Agentless :</strong> C'est un outil "Agentless" (on n'a rien besoin d'installer sur les serveurs cibles), ce qui le rend très simple à utiliser en entreprise.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="veille-section">
+                        <h4><span class="section-number">🚀</span> Les 3 grandes tendances de 2026</h4>
+                        <div class="trends-grid">
+                            <div class="trend-card">
+                                <div class="trend-icon">
+                                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M9 11l3 3L22 4"></path>
+                                        <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
+                                    </svg>
+                                </div>
+                                <h5>1. Le GitOps</h5>
+                                <p>On ne lance plus les scripts à la main. On dépose le code sur un serveur (Git), et l'infrastructure se met à jour toute seule. C'est l'automatisation ultime.</p>
+                            </div>
+
+                            <div class="trend-card">
+                                <div class="trend-icon">
+                                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                                    </svg>
+                                </div>
+                                <h5>2. La Sécurité par le Code (DevSecOps)</h5>
+                                <p>Ma veille me montre que la sécurité est maintenant vérifiée pendant l'écriture du script, avant même que le serveur n'existe.</p>
+                            </div>
+
+                            <div class="trend-card">
+                                <div class="trend-icon">
+                                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <polyline points="16 18 22 12 16 6"></polyline>
+                                        <polyline points="8 6 2 12 8 18"></polyline>
+                                    </svg>
+                                </div>
+                                <h5>3. L'IA Assistante</h5>
+                                <p>L'utilisation de l'IA pour aider l'administrateur à écrire des scripts sans erreurs et plus sécurisés.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="veille-section">
+                        <h4><span class="section-number">📢</span> Configuration de mes Google Alerts</h4>
+                        <p class="section-intro">Pour ne rien rater, j'ai configuré ces 4 alertes précises :</p>
+                        <div class="alerts-grid-cards">
+                            <a href="https://www.google.fr/alerts#1:0,q:Terraform+AND+Ansible+AND+(DevOps+OR+IaC)" class="alert-card-link" target="_blank">
+                                <div class="alert-icon">🥊</div>
+                                <h5>Le Duel/Duo</h5>
+                                <p class="alert-query">"Terraform" AND "Ansible" AND (DevOps OR IaC)</p>
+                                <p class="alert-reason">Pour les comparatifs techniques et les guides d'intégration.</p>
+                            </a>
+
+                            <a href="https://www.google.fr/alerts#1:0,q:OpenTofu+OR+Terraform+license+OR+HashiCorp+news" class="alert-card-link" target="_blank">
+                                <div class="alert-icon">🔄</div>
+                                <h5>L'Alternative</h5>
+                                <p class="alert-query">"OpenTofu" OR "Terraform license" OR "HashiCorp news"</p>
+                                <p class="alert-reason">Pour suivre la guerre des licences et l'évolution de l'open-source.</p>
+                            </a>
+
+                            <a href="https://www.google.fr/alerts#1:0,q:Infrastructure+as+Code+AND+(Security+OR+Vulnerability+OR+Checkov)" class="alert-card-link" target="_blank">
+                                <div class="alert-icon">🔒</div>
+                                <h5>La Sécurité</h5>
+                                <p class="alert-query">"Infrastructure as Code" AND (Security OR Vulnerability OR Checkov)</p>
+                                <p class="alert-reason">Pour rester à jour sur les failles et la conformité (Policy as Code).</p>
+                            </a>
+
+                            <a href="https://www.google.fr/alerts#1:0,q:Crossplane+OR+Pulumi+OR+GitOps+trends+2026" class="alert-card-link" target="_blank">
+                                <div class="alert-icon">✨</div>
+                                <h5>L'Innovation</h5>
+                                <p class="alert-query">"Crossplane" OR "Pulumi" OR "GitOps trends 2026"</p>
+                                <p class="alert-reason">Pour surveiller les outils qui pourraient remplacer Terraform demain.</p>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Contact -->
+        <section id="contact" class="section-page">
+            <div class="page-container fade-in">
+                <div class="page-header">
+                    <span class="page-number">07</span>
+                    <h2 class="page-title">Me Contacter</h2>
+                    <div class="title-underline"></div>
+                </div>
+                <div class="contact-content">
+                    <div class="contact-intro">
+                        <p>N'hésitez pas à me contacter pour toute opportunité de stage, alternance ou projet professionnel.</p>
+                    </div>
+                    <div class="contact-grid">
+                        <a href="mailto:metahrilithicia@gmail.com" class="contact-card">
+                            <div class="contact-icon">
+                                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                    <polyline points="22,6 12,13 2,6"></polyline>
+                                </svg>
+                            </div>
+                            <h3>Email</h3>
+                            <p>metahrilithicia@gmail.com</p>
+                        </a>
+
+                        <a href="tel:+33743532493" class="contact-card">
+                            <div class="contact-icon">
+                                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                </svg>
+                            </div>
+                            <h3>Téléphone</h3>
+                            <p>+33 7 43 53 24 93</p>
+                        </a>
+
+                        <a href="https://www.linkedin.com/in/lithicia-metahri" class="contact-card" target="_blank">
+                            <div class="contact-icon">
+                                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                                    <rect x="2" y="9" width="4" height="12"></rect>
+                                    <circle cx="4" cy="4" r="2"></circle>
+                                </svg>
+                            </div>
+                            <h3>LinkedIn</h3>
+                            <p>Lithicia Metahri</p>
+                        </a>
+                    </div>
+
+                    <!-- Formulaire de contact -->
+                    <div class="contact-form-section">
+                        <h3>Envoyez-moi un message</h3>
+                        <form class="contact-form" id="contact-form">
+                            <div class="form-group">
+                                <label for="name">Nom</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-large">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                                </svg>
+                                Envoyer le message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Metahri Lithicia - Portfolio BTS SIO SISR</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
